@@ -1,3 +1,75 @@
+# Git Commands – Lab 2 & Lab 3
+
+## Lab 2 – Git Setup
+
+| Command | What it does |
+|---|---|
+| `git --version` | Check if Git is installed |
+| `sudo apt update` | Update package information |
+| `sudo apt install git -y` | Install Git |
+| `git config --global user.name "Your Name"` | Set your Git username |
+| `git config --global user.email "your@email.com"` | Set your Git email |
+| `git init` | Create a local Git repository |
+| `git add .` | Stage all files |
+| `git commit -m "Initial commit"` | Save changes locally |
+| `sudo apt install gh` | Install GitHub CLI |
+| `gh auth login` | Login to GitHub |
+| `git remote add origin <URL>` | Connect to GitHub |
+| `git push -u origin master` | Push master branch to GitHub |
+
+### Lab 2 – First Time Push
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+gh auth login
+git remote add origin <GitHub-Repository-URL>
+git push -u origin master
+```
+
+## Lab 3 – Git Branching
+
+| Command | What it does |
+|---|---|
+| `git checkout -b feature/product-crud` | Create and switch to a new branch |
+| `git add .` | Stage changes |
+| `git commit -m "Added CRUD"` | Save changes |
+| `git push -u origin feature/product-crud` | Push new branch to GitHub |
+| `git checkout master` | Switch to master |
+| `git merge feature/product-crud` | Merge feature branch into master |
+| `git push origin master` | Push updated master to GitHub |
+
+### Lab 3 – Feature Branch Workflow
+
+```bash
+git checkout -b feature/product-crud
+git add .
+git commit -m "Refactored routes and added PUT/DELETE"
+git push -u origin feature/product-crud
+
+git checkout master
+git merge feature/product-crud
+git push origin master
+```
+
+## Remember
+
+- `init` = start Git
+- `add` = stage files
+- `commit` = save locally
+- `remote` = connect to GitHub
+- `push` = upload to GitHub
+- `pull` = get changes from GitHub
+- `checkout -b` = create and switch branch
+- `merge` = combine branches
+- `gh auth login` = authenticate with GitHub
+
+**Note:** Some repositories use `main` instead of `master`. Use the branch name your repository has.
+
+
+
+Additional
 # Git & GitHub Commands Cheatsheet
 
 ## 1. Check Git
